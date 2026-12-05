@@ -118,6 +118,6 @@ As the **Founder of Zunaro Labs**, I combine AI development platforms (**Google 
 - **LinkedIn:** [linkedin.com/in/amos-solomanraj-nadar-612833432](https://www.linkedin.com/in/amos-solomanraj-nadar-612833432)
 - **GitHub:** [github.com/amos574](https://github.com/amos574)
 - **Email:** [amossolomanrajnadar@gmail.com](mailto:amossolomanrajnadar@gmail.com)
-- **Instagram:** Amos_25062008 (https://www.instagram.com/amos_25062008/).
+- **Instagram:** (https://www.instagram.com/amos_25062008/).
 - **Phone / WhatsApp:** `+91 9653226291`
 - **Location:** Goregaon West, Mumbai – 400104, Maharashtra, India
