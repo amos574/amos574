@@ -108,7 +108,7 @@ As the **Founder of Zunaro Labs**, I combine AI development platforms (**Google 
 | **Cloud, DevOps & Automation** | Firebase (Hosting, Auth, Firestore), Git, GitHub, GitHub Actions, Google Sheets Automation |
 | **Systems & Scripting** | Windows 11 Pro Administration, PowerShell Scripting, Windows Batch Files, Kali Linux |
 | **Live Broadcast & Media** | OBS Studio, vMix, Live Audio Routing, Multi-Camera Switching, Video Editing |
-| **Design & Music** | Thumbnail & Poster Design (`1280×720`, `9:16`), Printable Music Score Formatting, Keyboardist (4-Part Harmony) |
+| **Design & Music** | Thumbnail & Poster Design (`1280×720`, `9:16`), Keyboardist Playing in 4-Part Harmony |
 | **Languages** | English, Hindi, Tamil |
 
 ---
