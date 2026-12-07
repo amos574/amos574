@@ -32,12 +32,12 @@ As the **Founder of Zunaro Labs**, I combine AI development platforms (**Google 
 - Provide office computer maintenance, software management, and day-to-day technical support.
 
 ### **Full Stack Engineer Virtual Intern** — *SkillMe*
-`November 2026 – Present`
-- Completed **Week 1** and **Week 2** engineering milestones focused on responsive web development and GitHub version control.
-- Actively building and refining [**Modern Interactive Portfolio & DevStudio**](https://github.com/amos574/Modern-portfolio-divested-).
+`November 2026 – December 2026` *(Completed)*
+- Completed all engineering milestones focused on responsive web development, semantic HTML5/CSS3, and GitHub version control.
+- Built and deployed [**Modern Interactive Portfolio & DevStudio**](https://github.com/amos574/Modern-portfolio-divested-).
 
 ### **Founder & App Builder** — *Zunaro Labs*
-`2026 – Present`
+`August 2026 – Present`
 - Design, build, and deploy custom web applications, expense trackers, automated reporting tools, and live audio utilities for personal, academic, and community use.
 - Launching freelance web and app development services for clients starting **December 2026**.
 
@@ -53,18 +53,18 @@ As the **Founder of Zunaro Labs**, I combine AI development platforms (**Google 
 
 ### ✅ Completed Projects
 
-| Project | Tech Stack | Overview |
+| Project | Tech Stack / Repo | Overview |
 | :--- | :--- | :--- |
 | **SJTC Lyrics Application**<br>*(In Active Church Use)* | Google Apps Script (`UI.html`, `PresetLogs.gs`, `User.gs`), Google Sheets | Live presentation web application built for a church media team to display song lyrics on screen, manage stage presets, and maintain organized user logs during services. |
 | **AI-04 Soundcard Operating Console**<br>*(In Active Church Use)* | Google AI Studio, Web Audio, OBS Studio | Browser-based audio mixer and soundcard control console integrated with **OBS Studio** for live broadcast sound management. |
 | **Daily House Expense Tracker Pro**<br>*(Live Production App)* | Firebase Hosting, Progressive Web App (PWA), JavaScript | Installable web application ([`daily-house-expense-trackerpro.firebaseapp.com`](https://daily-house-expense-trackerpro.firebaseapp.com)) for tracking daily household expenses with custom categories and automated summaries. |
+| **Modern Interactive Portfolio & DevStudio**<br>*(Internship Capstone)* | [`amos574/Modern-portfolio-divested-`](https://github.com/amos574/Modern-portfolio-divested-) | Personal interactive developer portfolio built and completed as part of the SkillMe Full Stack Engineer Virtual Internship. |
 
 ### 🔄 Ongoing Projects
 
 | Project | Repository | Overview |
 | :--- | :--- | :--- |
 | **System Usage Logger Pro** | [`amos574/SYSTEM-USAGE-LOGGER-PRO`](https://github.com/amos574/SYSTEM-USAGE-LOGGER-PRO) | Windows system telemetry and monitoring solution initially created for the *Gen AI Academy APAC Edition Ideathon (Hack2skill)* and currently being rebuilt in **Google AI Studio** with Firebase Auth, Firestore, PowerShell background agents, GitHub Actions CI/CD, email alerts, and remote screen lockouts. |
-| **Modern Interactive Portfolio & DevStudio** | [`amos574/Modern-portfolio-divested-`](https://github.com/amos574/Modern-portfolio-divested-) | Personal interactive developer portfolio built as part of the SkillMe Full Stack Engineer Virtual Internship. |
 
 ### 🗓️ Upcoming Projects (2027)
 
@@ -88,8 +88,8 @@ As the **Founder of Zunaro Labs**, I combine AI development platforms (**Google 
 | Qualification | Institution | Year | Result |
 | :--- | :--- | :---: | :---: |
 | **Bachelor of Commerce (FY B.Com)** | Vivek College of Commerce, Mumbai | 2026 – Present | Pursuing |
-| **Higher Secondary Certificate (HSC — Commerce, IT)** | Maharashtra Vidyalaya Junior College | 2026 | **60%** |
-| **Secondary School Certificate (SSC)** | St. Thomas Academy | 2024 | **54%** |
+| **Higher Secondary Certificate (HSC — Commerce, IT)** | Maharashtra Vidyalaya Junior College | 2025 – 2026 | **60%** |
+| **Secondary School Certificate (SSC)** | St. Thomas Academy | 2024 – 2025 | **54%** |
 
 ### **Certifications & Technical Courses**
 
@@ -118,6 +118,6 @@ As the **Founder of Zunaro Labs**, I combine AI development platforms (**Google 
 - **LinkedIn:** [linkedin.com/in/amos-solomanraj-nadar-612833432](https://www.linkedin.com/in/amos-solomanraj-nadar-612833432)
 - **GitHub:** [github.com/amos574](https://github.com/amos574)
 - **Email:** [amossolomanrajnadar@gmail.com](mailto:amossolomanrajnadar@gmail.com)
-- **Instagram:** (https://www.instagram.com/amos_25062008/).
+- **Instagram:** [instagram.com/amos_25062008](https://www.instagram.com/amos_25062008/)
 - **Phone / WhatsApp:** `+91 9653226291`
 - **Location:** Goregaon West, Mumbai – 400104, Maharashtra, India
